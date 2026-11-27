@@ -1,0 +1,62 @@
+{
+  "chain": "bsc",
+  "chainName": "BNB Smart Chain",
+  "native": "BNB",
+  "block": "135964274",
+  "wallet": null,
+  "amountSource": "amount",
+  "token": {
+    "address": "0x0E09FaBB73Bd3Ade0a17ECC321fD13a19e81cE82",
+    "symbol": "Cake",
+    "decimals": 18,
+    "balanceRaw": "0",
+    "balance": "0"
+  },
+  "amountInRaw": "10000000000000000000000",
+  "amountIn": "10000",
+  "pool": {
+    "address": "0x0ed7e52944161450477ee417de9cd3a859b14fd0",
+    "type": "v2",
+    "token0": "0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
+    "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+    "reserve0": "5148339418251369859955155",
+    "reserve1": "14585782100742508091610",
+    "feeBps": 25
+  },
+  "quoteToken": {
+    "address": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+    "symbol": "WBNB",
+    "decimals": 18
+  },
+  "spotPrice": {
+    "human": "0.0028331",
+    "rational": "14585782100742508091610/5148339418251369859955155"
+  },
+  "effectivePriceHuman": "0.00282055",
+  "paperValueRaw": "28331042139596459454",
+  "paperValue": "28.331042139596459454",
+  "exitGrossRaw": "28205565744522339642",
+  "exitGross": "28.205565744522339642",
+  "gasPriceWei": "50000000",
+  "gasUnits": "180000",
+  "gasCostNativeRaw": "9000000000000",
+  "gasCostNative": "0.000009",
+  "gasCostQuoteRaw": "9000000000000",
+  "gasCostQuote": "0.000009",
+  "exitNetRaw": "28205556744522339642",
+  "exitNet": "28.205556744522339642",
+  "keepPct": 99.55,
+  "priceImpactBps": 45,
+  "priceImpactPct": 0.45,
+  "effectivePriceRaw": "2820556574452233",
+  "soldRaw": "10000000000000000000000",
+  "sold": "10000",
+  "feePaidRaw": "25000000000000000000",
+  "feePaid": "25",
+  "ticksCrossed": 0,
+  "wordsFetched": 0,
+  "ticksFetched": 0,
+  "exhausted": false,
+  "verdict": "EXITABLE",
+  "warnings": []
+}
